@@ -271,8 +271,8 @@ window.KW_CV = {
   "SEM"
  ],
  "scholar": {
-  "as_of": "2026-11-23",
-  "citations": 19,
+  "as_of": "2026-11-30",
+  "citations": 20,
   "h_index": 2,
   "i10_index": 1
  },
@@ -357,7 +357,7 @@ window.KW_CV = {
    "ref": "529, 172911",
    "if": 13.2,
    "doi": "10.1016/j.cej.2026.172911",
-   "cites": 4,
+   "cites": 5,
    "topic": "Membrane"
   },
   {
