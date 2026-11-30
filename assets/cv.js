@@ -45,6 +45,10 @@ window.KW_CV = {
    ],
    "related": [
     {
+     "label": "Adv. Funct. Mater. 2026 · corrosion-resistant Zn metal anodes",
+     "href": "https://doi.org/10.1002/adfm.79875"
+    },
+    {
      "label": "Small 2026 · microalgal nanovesicles",
      "href": "https://doi.org/10.1002/smll.202511456"
     },
@@ -135,7 +139,8 @@ window.KW_CV = {
   "Photoswitchable (DASA) polymers",
   "Acrylic rubbers & PLA films",
   "Silk nanofibers",
-  "RNA–CNT hybrids"
+  "RNA–CNT hybrids",
+  "Zn metal anodes"
  ],
  "gallery": [
   {
