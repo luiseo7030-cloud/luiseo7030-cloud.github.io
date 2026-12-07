@@ -5,8 +5,6 @@ window.KW_CV = {
  "me": "Kyungwon Seo",
  "role": "Research Assistant",
  "lab": "Morphology Intelligence Lab · Advisor: Prof. Hyosung An",
- "lab_ko": "한양대학교 화학공학과 이미징 기반 소재 지능 연구실",
- "affiliation": "Department of Chemical Engineering, Hanyang University",
  "email": "luiseo7030[at]jnu[dot]ac[dot]kr",
  "links": [
   {
@@ -276,7 +274,7 @@ window.KW_CV = {
   "SEM"
  ],
  "scholar": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "citations": 20,
   "h_index": 2,
   "i10_index": 1
