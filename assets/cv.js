@@ -4,7 +4,6 @@ window.KW_CV = {
  "name_ko": "서경원",
  "me": "Kyungwon Seo",
  "role": "Research Assistant",
- "lab": "Morphology Intelligence Lab · Advisor: Prof. Hyosung An",
  "email": "luiseo7030[at]jnu[dot]ac[dot]kr",
  "links": [
   {
