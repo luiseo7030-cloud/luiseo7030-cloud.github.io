@@ -118,6 +118,10 @@ window.KW_CV = {
    ],
    "related": [
     {
+     "label": "PNAS 2026 · amorphous assemblies of anisometric colloids",
+     "href": "https://doi.org/10.1073/pnas.2620332123"
+    },
+    {
      "label": "J. Mater. Chem. A 2026 · antisolvent-free perovskite solar cells",
      "href": "https://doi.org/10.1039/d6ta03812c"
     }
@@ -137,7 +141,8 @@ window.KW_CV = {
   "Acrylic rubbers & PLA films",
   "Silk nanofibers",
   "RNA–CNT hybrids",
-  "Zn metal anodes"
+  "Zn metal anodes",
+  "Anisometric colloids"
  ],
  "gallery": [
   {
@@ -313,8 +318,8 @@ window.KW_CV = {
    "authors": "Yeonseo Joo, Kyungwon Seo, Hyosung An, Daeyeon Lee, Hyerim Hwang",
    "title": "Arrested order propagation in amorphous assemblies of anisometric colloids",
    "journal": "Proceedings of the National Academy of Sciences",
-   "ref": "Accepted",
-   "url": "https://www.hyosung-an.com/publications",
+   "ref": "123, e2620332123",
+   "doi": "10.1073/pnas.2620332123",
    "cites": 0,
    "topic": "Colloids"
   },
@@ -525,6 +530,18 @@ window.KW_CV = {
   }
  ],
  "news": [
+  {
+   "date": "2026-12-10",
+   "tag": "paper",
+   "title": "New paper in PNAS",
+   "text": "Our collaborative work on how order propagation is arrested in amorphous assemblies of anisometric colloids is out in PNAS. Kyungwon carried out the StarDist image analysis. In collaboration with Prof. Hyerim Hwang's team at Ewha Womans University.",
+   "links": [
+    {
+     "label": "DOI",
+     "href": "https://doi.org/10.1073/pnas.2620332123"
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "tag": "paper",
