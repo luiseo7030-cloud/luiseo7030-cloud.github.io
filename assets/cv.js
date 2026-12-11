@@ -319,6 +319,7 @@ window.KW_CV = {
    "title": "Arrested order propagation in amorphous assemblies of anisometric colloids",
    "journal": "Proceedings of the National Academy of Sciences",
    "ref": "123, e2620332123",
+   "if": 9.5,
    "doi": "10.1073/pnas.2620332123",
    "cites": 0,
    "topic": "Colloids"
@@ -534,7 +535,7 @@ window.KW_CV = {
    "date": "2026-12-10",
    "tag": "paper",
    "title": "New paper in PNAS",
-   "text": "Our collaborative work on how order propagation is arrested in amorphous assemblies of anisometric colloids is out in PNAS. Kyungwon carried out the StarDist image analysis. In collaboration with Prof. Hyerim Hwang's team at Ewha Womans University.",
+   "text": "Our collaborative work on how order propagation is arrested in amorphous assemblies of anisometric colloids is out in PNAS (IF 9.5). Kyungwon carried out the StarDist image analysis. In collaboration with Prof. Hyerim Hwang's team at Ewha Womans University.",
    "links": [
     {
      "label": "DOI",
